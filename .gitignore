@@ -1,0 +1,23 @@
+# Advent of Code puzzle inputs
+input*.txt
+example*.txt
+sample*.txt
+*.in
+
+# Editors & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+# Devenv
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
