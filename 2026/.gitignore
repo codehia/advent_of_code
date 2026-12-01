@@ -1,0 +1,27 @@
+# Compiled binaries & object files
+*.o
+*.obj
+*.out
+*.exe
+*.app
+*.d
+*.gch
+*.pch
+a.out
+solve
+main
+
+# Build directories & tool caches
+build/
+cmake-build-*/
+.cache/
+compile_commands.json
+.devenv*
+devenv.local.nix
+devenv.local.yaml
+
+# direnv
+.direnv
+
+# pre-commit
+.pre-commit-config.yaml
